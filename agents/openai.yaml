@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explain Research Paper"
+  short_description: "Explain research papers clearly for non-specialists"
+  default_prompt: "Use $explain-research-paper to explain this paper in plain language, covering its question, difficulties, method, experiments, findings, and limitations."
